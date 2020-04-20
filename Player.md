@@ -16,6 +16,9 @@ Blocks
 BlockDefense (creativity, elusiveness)
 
 
+Endurance (minutes per game)
+
+
 Fouls
 
 FoulDefense (ability to draw fouls)
@@ -45,3 +48,6 @@ TurnoverDefense (ballhandling 2)
 
 
 ThreePointLikelihood
+
+
+UsageRate (ball-stopper-ness)
