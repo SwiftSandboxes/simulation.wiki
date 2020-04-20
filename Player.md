@@ -29,7 +29,7 @@ Rebounds (offensive rebounding)
 ReboundDefense (defensive rebounding)
 
 
-Shots
+Shots (shooting percentage)
 
 ShotDefense (on ball defense)
 
@@ -39,7 +39,7 @@ Steals
 StealDefense (ballhandling)
 
 
-ThreePointShots
+ThreePointShots (3pt shooting percentage)
 
 
 Turnovers
@@ -47,7 +47,7 @@ Turnovers
 TurnoverDefense (ballhandling 2)
 
 
-ThreePointLikelihood
+ThreePointLikelihood (2s vs 3s)
 
 
 UsageRate (ball-stopper-ness)
